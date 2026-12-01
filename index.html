@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171713">
+  <meta name="description" content="Maison Élan — seasonal dining, thoughtful hospitality, and modern French-inspired cuisine.">
+  <title>Maison Élan | A Modern Dining Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">A little more time around the table. <a href="#reservation">Reserve your experience <span>↗</span></a></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Maison Élan home">Maison <em>Élan</em><span class="brand-dot">.</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#story">Our story</a>
+      <a href="#menu">The menu</a>
+      <a href="#experience">Experience</a>
+      <a href="#reviews">Kind words</a>
+      <a class="nav-cta" href="#reservation">Book a table <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="hero-image" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2200&q=88" alt="Beautifully presented fine dining table" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">A NEW EXPRESSION OF DINING · EST. 2018</p>
+        <h1>Gather.<br><em>Savour.</em> Stay.</h1>
+        <p class="hero-copy">An invitation to slow down, discover something beautiful, and make room for one more memory.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#reservation">Reserve your table <span>↗</span></a>
+          <a class="text-link light-link" href="#menu">Explore our menu <span>↓</span></a>
+        </div>
+      </div>
+      <div class="hero-note"><span>01 / 04</span><span>GOOD FOOD. GOOD COMPANY.</span><span>SCROLL TO DISCOVER ↓</span></div>
+    </section>
+
+    <section class="intro section-pad" id="story">
+      <div class="intro-label"><span class="eyebrow">THE MAISON PHILOSOPHY</span><span class="vertical-line"></span><span class="small-muted">01 — OUR STORY</span></div>
+      <div class="intro-main">
+        <h2>More than a meal.<br><em>A feeling that stays.</em></h2>
+        <div class="intro-bottom">
+          <p>At Maison Élan, we believe the best moments are never rushed. Our kitchen brings seasonal ingredients, thoughtful craft, and a little unexpected delight to the table — creating food that feels both familiar and new.</p>
+          <a class="circle-link" href="#experience" aria-label="Discover our experience">Discover<br>our story <span>↘</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-grid">
+      <div class="story-photo photo-one">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85" alt="Warm and intimate restaurant interior" loading="lazy">
+        <span class="photo-caption">A space made for staying awhile</span>
+      </div>
+      <div class="story-copy">
+        <span class="eyebrow">ROOTED IN THE SEASONS</span>
+        <h2>Thoughtful by<br><em>nature.</em></h2>
+        <p>We work with the rhythm of the seasons and let exceptional produce lead the way. Every plate is considered, every detail intentional, and every visit a chance to experience something worth remembering.</p>
+        <div class="signature">With warmth, <span>Maison Élan</span></div>
+      </div>
+      <div class="story-photo photo-two">
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=85" alt="Chef preparing a dish in the kitchen" loading="lazy">
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-heading">
+        <div><span class="eyebrow">MADE WITH THE MOMENT</span><h2>A taste of <em>Élan.</em></h2></div>
+        <p>Season-led plates, beautiful ingredients, and flavours that linger long after the last bite.</p>
+      </div>
+      <div class="menu-filters" role="group" aria-label="Filter menu items">
+        <button class="filter-button active" data-filter="all">All dishes <span>06</span></button>
+        <button class="filter-button" data-filter="small">To begin <span>02</span></button>
+        <button class="filter-button" data-filter="main">Mains <span>02</span></button>
+        <button class="filter-button" data-filter="sweet">Something sweet <span>02</span></button>
+      </div>
+      <div class="menu-grid">
+        <article class="dish-card" data-category="small">
+          <div class="dish-image"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Fresh seasonal salad" loading="lazy"><span class="dish-number">01</span></div>
+          <div class="dish-meta"><h3>Garden on a Plate</h3><span>₹ 480</span></div><p>Heirloom greens, whipped feta, citrus, toasted seeds</p><span class="dish-tag">TO BEGIN · VEGETARIAN</span>
+        </article>
+        <article class="dish-card" data-category="small">
+          <div class="dish-image"><img src="https://images.unsplash.com/photo-1547592180-86f5f3e9c9e8?auto=format&fit=crop&w=900&q=85" alt="Artfully plated starter" loading="lazy"><span class="dish-number">02</span></div>
+          <div class="dish-meta"><h3>Golden Hour Tart</h3><span>₹ 520</span></div><p>Caramelised onion, goat cheese, garden herbs</p><span class="dish-tag">TO BEGIN · HOUSE FAVOURITE</span>
+        </article>
+        <article class="dish-card" data-category="main">
+          <div class="dish-image"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85" alt="Chef's signature main course" loading="lazy"><span class="dish-number">03</span></div>
+          <div class="dish-meta"><h3>The Slow Sunday</h3><span>₹ 890</span></div><p>Slow-roasted seasonal vegetables, silky jus, herbs</p><span class="dish-tag">MAIN COURSE · SIGNATURE</span>
+        </article>
+        <article class="dish-card" data-category="main">
+          <div class="dish-image"><img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=900&q=85" alt="Elegant plated dinner" loading="lazy"><span class="dish-number">04</span></div>
+          <div class="dish-meta"><h3>Ember & Earth</h3><span>₹ 820</span></div><p>Fire-kissed produce, brown butter, crisp shallots</p><span class="dish-tag">MAIN COURSE · SEASONAL</span>
+        </article>
+        <article class="dish-card" data-category="sweet">
+          <div class="dish-image"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=85" alt="Delicate dessert with berries" loading="lazy"><span class="dish-number">05</span></div>
+          <div class="dish-meta"><h3>Cloud Nine</h3><span>₹ 390</span></div><p>Vanilla crémeux, berries, delicate almond crumb</p><span class="dish-tag">DESSERT · VEGETARIAN</span>
+        </article>
+        <article class="dish-card" data-category="sweet">
+          <div class="dish-image"><img src="https://images.unsplash.com/photo-1551024506-0 քարտ?auto=format&fit=crop&w=900&q=85" alt="Chocolate dessert" loading="lazy"><span class="dish-number">06</span></div>
+          <div class="dish-meta"><h3>Midnight Muse</h3><span>₹ 420</span></div><p>Dark chocolate, sea salt, olive oil, warm madeleine</p><span class="dish-tag">DESSERT · HOUSE FAVOURITE</span>
+        </article>
+      </div>
+      <p class="menu-footnote">Our menu changes with the seasons. Please let our team know about dietary requirements.</p>
+    </section>
+
+    <section class="feature-banner" id="experience">
+      <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=2000&q=85" alt="Beautifully styled dining table" loading="lazy">
+      <div class="feature-overlay"></div>
+      <div class="feature-content"><span class="eyebrow light">THE ART OF BEING TOGETHER</span><h2>Make an evening<br><em>of it.</em></h2><p>Come for the flavours. Stay for the atmosphere. Leave with a story.</p><a class="button button-outline" href="#reservation">Plan your visit <span>↗</span></a></div>
+    </section>
+
+    <section class="details section-pad">
+      <div class="detail-item"><span class="detail-icon">✳</span><span class="eyebrow">THE KITCHEN</span><h3>Seasonal<br>and soulful.</h3><p>Thoughtful menus inspired by the best of what each season brings.</p></div>
+      <div class="detail-item"><span class="detail-icon">◌</span><span class="eyebrow">THE SPACE</span><h3>Warmth in<br>every detail.</h3><p>Soft light, considered design, and a welcoming seat just for you.</p></div>
+      <div class="detail-item"><span class="detail-icon">✧</span><span class="eyebrow">THE PEOPLE</span><h3>Made better<br>together.</h3><p>Genuine hospitality that makes every guest feel at home.</p></div>
+    </section>
+
+    <section class="quote-section section-pad" id="reviews">
+      <span class="eyebrow">KIND WORDS, SHARED</span>
+      <div class="quote-mark">“</div>
+      <blockquote>It’s the kind of place where dinner turns into the whole evening — beautiful food, thoughtful service, and an atmosphere you want to return to.</blockquote>
+      <div class="quote-author"><span></span> A GUEST AT MAISON ÉLAN <span></span></div>
+    </section>
+
+    <section class="reservation-section" id="reservation">
+      <div class="reservation-image"><img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=1300&q=85" alt="An intimate restaurant table set for dinner" loading="lazy"><div class="reservation-image-note">YOUR TABLE IS WAITING</div></div>
+      <div class="reservation-content">
+        <span class="eyebrow">WE’D LOVE TO WELCOME YOU</span>
+        <h2>Save a seat<br><em>at our table.</em></h2>
+        <p>Tell us a little about your visit. Our team will be in touch to confirm your reservation.</p>
+        <form id="reservation-form">
+          <div class="form-row"><label>Your name<input name="name" type="text" placeholder="Name" required></label><label>Email address<input name="email" type="email" placeholder="you@example.com" required></label></div>
+          <div class="form-row"><label>Date<input name="date" type="date" required></label><label>Preferred time<select name="time" required><option value="">Choose a time</option><option>12:00 PM</option><option>1:00 PM</option><option>7:00 PM</option><option>7:30 PM</option><option>8:00 PM</option><option>8:30 PM</option></select></label></div>
+          <label>Number of guests<select name="guests" required><option value="">Select guests</option><option>1 guest</option><option>2 guests</option><option>3 guests</option><option>4 guests</option><option>5 guests</option><option>6 guests</option></select></label>
+          <button class="button button-dark submit-button" type="submit">Request a reservation <span>↗</span></button>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+          <small>This demo form displays your request locally; connect a booking service or backend to receive reservations.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top"><a class="brand footer-brand" href="#top">Maison <em>Élan</em><span class="brand-dot">.</span></a><p>Good food. Open hearts.<br>Always room at the table.</p><a class="back-top" href="#top">BACK TO TOP ↑</a></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> MAISON ÉLAN. MADE WITH INTENTION.</span><span>HOURS · TUE—SUN, 12 PM—10 PM</span><span>INSTAGRAM&nbsp; ↗ &nbsp; CONTACT&nbsp; ↗</span></div>
+  </footer>
+</body>
+</html>
